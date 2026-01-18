@@ -1,0 +1,11 @@
+The universal reset was used ensures uniform spacing and typography across all elements.
+
+The monospaced font was used to give the site a distinctive, technical feel.
+
+The color palette was built around deep blue for structure and trust, which was complemented by a vibrant orange for calls-to-action, creating clear contrast and drawing attention to interactive elements.
+
+Flexbox and CSS Grid were used to achieve a responsive and well-aligned layout ensuring that the navigation and product cards adapt smoothly to different screen sizes.
+
+The product section employs card-based designed with soft shadows, rounded corners, and hover animations to create depth and a sense of interactivity.
+
+Subtle transitions and transform effects were used to enhance user engagement by providing visual feedback on hover.
